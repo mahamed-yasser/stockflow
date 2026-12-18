@@ -1,5 +1,7 @@
 # StockFlow
 
+[![tests](https://github.com/mahamed-yasser/stockflow/actions/workflows/tests.yml/badge.svg)](https://github.com/mahamed-yasser/stockflow/actions/workflows/tests.yml)
+
 Inventory, orders and sales reports for small shops. Local demo project. Demo products and customers are fictional.
 
 ![StockFlow screen](docs/02-dashboard.png)
